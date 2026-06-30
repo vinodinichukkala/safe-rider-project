@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile - SafeRide</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f2f5f9;
+padding-bottom:80px;
+}
+
+header{
+background:linear-gradient(135deg,#1565C0,#42A5F5);
+padding:20px;
+text-align:center;
+color:white;
+border-radius:0 0 20px 20px;
+}
+
+.container{
+padding:20px;
+}
+
+.card{
+background:white;
+padding:18px;
+border-radius:18px;
+margin-bottom:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+h2{
+color:#1565C0;
+margin-bottom:15px;
+}
+
+.profile-box{
+text-align:center;
+}
+
+.profile-box img{
+width:100px;
+height:100px;
+border-radius:50%;
+border:4px solid #1565C0;
+margin-bottom:10px;
+}
+
+.info-row{
+display:flex;
+justify-content:space-between;
+padding:12px;
+background:#f7f7f7;
+margin-bottom:10px;
+border-radius:10px;
+}
+
+.logout{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:red;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+.bottom-nav{
+position:fixed;
+bottom:0;
+width:100%;
+display:flex;
+justify-content:space-around;
+background:white;
+padding:15px;
+box-shadow:0 -2px 10px rgba(0,0,0,.1);
+}
+
+.bottom-nav a{
+text-decoration:none;
+color:#1565C0;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>👤 My Profile</h1>
+<p id="accountType">Account Information</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<div class="profile-box">
+
+<img src="https://via.placeholder.com/100">
+
+<h3 id="name"></h3>
+
+<p id="role"></p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>Personal Information</h2>
+
+<div id="profileInfo"></div>
+
+</div>
+
+
+<div class="card">
+
+<button class="logout" onclick="logout()">
+Logout
+</button>
+
+</div>
+
+</div>
+
+<div class="bottom-nav">
+
+<a id="homeLink">🏠 Home</a>
+
+<a href="tracking.html">📍 Tracking</a>
+
+<a href="alert.html">🚨 Alerts</a>
+
+<a href="profile.html">👤 Profile</a>
+
+</div>
+
+
+<script>
+
+let role=localStorage.getItem("userRole");
+
+let profile=document.getElementById("profileInfo");
+let home=document.getElementById("homeLink");
+
+if(role==="parent"){
+
+document.getElementById("name").innerHTML="Vinodini";
+document.getElementById("role").innerHTML="Parent Account";
+document.getElementById("accountType").innerHTML="Parent Profile";
+
+home.href="parent-dashboard.html";
+
+profile.innerHTML=`
+
+<div class="info-row">
+<span>Mobile</span>
+<span>+91 XXXXXXXX</span>
+</div>
+
+<div class="info-row">
+<span>Student Name</span>
+<span>Rahul Kumar</span>
+</div>
+
+<div class="info-row">
+<span>School</span>
+<span>ABC School</span>
+</div>
+
+<div class="info-row">
+<span>Emergency Contact</span>
+<span>+91 XXXXXXXX</span>
+</div>
+
+`;
+
+}
+
+else{
+
+document.getElementById("name").innerHTML="Ramesh Kumar";
+document.getElementById("role").innerHTML="Driver Account";
+document.getElementById("accountType").innerHTML="Driver Profile";
+
+home.href="driver-dashboard.html";
+
+profile.innerHTML=`
+
+<div class="info-row">
+<span>Mobile</span>
+<span>+91 XXXXXXXX</span>
+</div>
+
+<div class="info-row">
+<span>Vehicle Number</span>
+<span>AP09 XX 4567</span>
+</div>
+
+<div class="info-row">
+<span>License ID</span>
+<span>DRV123456</span>
+</div>
+
+<div class="info-row">
+<span>Assigned Students</span>
+<span>12</span>
+</div>
+
+`;
+
+}
+
+function logout(){
+
+localStorage.clear();
+
+window.location.href="login.html";
+
+}
+
+</script>
+
+</body>
+</html>

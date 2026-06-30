@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parent Dashboard - SafeRide</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f2f5f9;
+padding-bottom:80px;
+}
+
+header{
+background:linear-gradient(135deg,#1565C0,#42A5F5);
+padding:20px;
+color:white;
+text-align:center;
+border-radius:0 0 20px 20px;
+}
+
+header h1{
+font-size:24px;
+}
+
+.container{
+padding:20px;
+}
+
+.card{
+background:white;
+padding:18px;
+border-radius:18px;
+margin-bottom:20px;
+box-shadow:0px 4px 15px rgba(0,0,0,.1);
+}
+
+h2{
+font-size:18px;
+margin-bottom:15px;
+color:#1565C0;
+}
+
+.status{
+display:flex;
+justify-content:space-between;
+padding:12px;
+background:#E8F5E9;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+.map{
+height:220px;
+background:#d9ebff;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:15px;
+font-size:20px;
+font-weight:bold;
+color:#1565C0;
+margin-bottom:15px;
+}
+
+.track-btn{
+width:100%;
+padding:12px;
+border:none;
+background:#009688;
+color:white;
+border-radius:12px;
+font-size:15px;
+cursor:pointer;
+}
+
+.driver{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.driver img{
+width:70px;
+height:70px;
+border-radius:50%;
+}
+
+.notification{
+padding:12px;
+margin-bottom:10px;
+border-left:5px solid #1565C0;
+background:#f8f8f8;
+border-radius:10px;
+}
+
+.alert{
+background:#fff3cd;
+border-left:5px solid orange;
+}
+
+.warning{
+background:#ffe0e0;
+border-left:5px solid red;
+}
+
+.sos{
+width:100%;
+padding:15px;
+background:red;
+color:white;
+border:none;
+border-radius:12px;
+margin-bottom:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+.panic{
+width:100%;
+padding:15px;
+background:#ff9800;
+color:white;
+border:none;
+border-radius:12px;
+font-size:16px;
+cursor:pointer;
+}
+
+.bottom-nav{
+position:fixed;
+bottom:0;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-around;
+padding:15px;
+box-shadow:0 -2px 10px rgba(0,0,0,.1);
+}
+
+.bottom-nav a{
+text-decoration:none;
+color:#1565C0;
+font-size:14px;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🚌 Parent Dashboard</h1>
+<p>Welcome to SafeRide</p>
+</header>
+
+<div class="container">
+
+<!-- Child Status -->
+
+<div class="card">
+
+<h2>Child Status</h2>
+
+<div class="status">
+<span>Student</span>
+<span>✅ Picked Up</span>
+</div>
+
+<div class="status">
+<span>School Arrival</span>
+<span>8:45 AM</span>
+</div>
+
+<div class="status">
+<span>Return Trip</span>
+<span>4:00 PM</span>
+</div>
+
+</div>
+
+
+<!-- Live Tracking -->
+
+<div class="card">
+
+<h2>Live Tracking</h2>
+
+<div class="map">
+📍 Live Vehicle Location
+</div>
+
+<button class="track-btn">
+Track Vehicle
+</button>
+
+</div>
+
+
+<!-- Driver Information -->
+
+<div class="card">
+
+<h2>Driver Details</h2>
+
+<div class="driver">
+
+<img src="https://via.placeholder.com/100">
+
+<div>
+
+<h3>Ramesh Kumar</h3>
+<p>Vehicle: AP09 XX 4567</p>
+<p>Contact: +91 XXXXXXXX</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Notifications -->
+
+<div class="card">
+
+<h2>Notifications</h2>
+
+<div class="notification">
+📍 Child Picked Up
+</div>
+
+<div class="notification">
+🏫 Child Reached School
+</div>
+
+<div class="notification">
+🚌 Child Boarded Return Trip
+</div>
+
+<div class="notification">
+🏠 Child Reached Home
+</div>
+
+</div>
+
+
+<!-- Alerts -->
+
+<div class="card">
+
+<h2>Safety Alerts</h2>
+
+<div class="notification alert">
+⚠ Unexpected Stop Alert
+</div>
+
+<div class="notification warning">
+🚨 Route Deviation Alert
+</div>
+
+</div>
+
+
+<!-- Emergency -->
+
+<div class="card">
+
+<h2>Emergency Actions</h2>
+
+<button class="sos"
+onclick="window.location.href='sos.html'">
+
+🚨 Emergency SOS
+
+</button>
+
+<button class="panic"
+onclick="window.location.href='sos.html'">
+
+⚠ Panic Alert
+
+</button>
+
+</div>
+
+</div>
+
+<div class="bottom-nav">
+
+<a href="index.html">🏠 Home</a>
+
+<a href="tracking.html">📍 Tracking</a>
+
+<a href="notifications.html">🔔 Alerts</a>
+
+<a href="profile.html">👤 Profile</a>
+
+</div>
+
+</body>
+</html>

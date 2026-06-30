@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Tracking - SafeRide</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f2f5f9;
+padding-bottom:80px;
+}
+
+header{
+background:linear-gradient(135deg,#1565C0,#42A5F5);
+padding:20px;
+color:white;
+text-align:center;
+border-radius:0 0 20px 20px;
+}
+
+.container{
+padding:20px;
+}
+
+.card{
+background:white;
+padding:18px;
+border-radius:18px;
+margin-bottom:20px;
+box-shadow:0px 5px 15px rgba(0,0,0,.1);
+}
+
+h2{
+color:#1565C0;
+margin-bottom:15px;
+font-size:18px;
+}
+
+.map{
+height:280px;
+border-radius:15px;
+background:#d9ebff;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:22px;
+font-weight:bold;
+color:#1565C0;
+margin-top:10px;
+}
+
+.status-box{
+display:flex;
+justify-content:space-between;
+background:#E8F5E9;
+padding:12px;
+margin-bottom:10px;
+border-radius:10px;
+}
+
+.driver{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.driver img{
+width:70px;
+height:70px;
+border-radius:50%;
+}
+
+.driver p{
+margin-top:5px;
+color:#555;
+}
+
+.alert{
+padding:12px;
+margin-bottom:10px;
+border-radius:10px;
+}
+
+.stop-alert{
+background:#fff3cd;
+border-left:5px solid orange;
+}
+
+.route-alert{
+background:#ffe6e6;
+border-left:5px solid red;
+}
+
+.timeline{
+position:relative;
+margin-left:10px;
+}
+
+.timeline-item{
+margin-bottom:20px;
+padding-left:30px;
+position:relative;
+}
+
+.timeline-item::before{
+content:"";
+position:absolute;
+left:0;
+top:5px;
+width:15px;
+height:15px;
+background:#1565C0;
+border-radius:50%;
+}
+
+.timeline-item::after{
+content:"";
+position:absolute;
+left:6px;
+top:20px;
+height:35px;
+width:3px;
+background:#ccc;
+}
+
+.timeline-item:last-child::after{
+display:none;
+}
+
+.bottom-nav{
+position:fixed;
+bottom:0;
+width:100%;
+display:flex;
+justify-content:space-around;
+padding:15px;
+background:white;
+box-shadow:0 -2px 10px rgba(0,0,0,.1);
+}
+
+.bottom-nav a{
+text-decoration:none;
+color:#1565C0;
+font-size:14px;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>📍 Live Tracking</h1>
+<p>Track Driver & Child Journey</p>
+
+</header>
+
+<div class="container">
+
+<!-- Tracking Map -->
+
+<div class="card">
+
+<h2>Vehicle Live Location</h2>
+
+<div class="map">
+🚌 Live GPS Tracking
+</div>
+
+</div>
+
+
+<!-- Trip Status -->
+
+<div class="card">
+
+<h2>Current Trip Status</h2>
+
+<div class="status-box">
+<span>Student Status</span>
+<span>✅ Picked Up</span>
+</div>
+
+<div class="status-box">
+<span>Estimated Arrival</span>
+<span>8:45 AM</span>
+</div>
+
+<div class="status-box">
+<span>Current Speed</span>
+<span>40 km/h</span>
+</div>
+
+</div>
+
+
+<!-- Driver Details -->
+
+<div class="card">
+
+<h2>Driver Information</h2>
+
+<div class="driver">
+
+<img src="https://via.placeholder.com/100">
+
+<div>
+
+<h3>Ramesh Kumar</h3>
+<p>Vehicle: AP09 XX 4567</p>
+<p>Phone: +91 XXXXXXXX</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Alerts -->
+
+<div class="card">
+
+<h2>Safety Alerts</h2>
+
+<div class="alert stop-alert">
+⚠ Vehicle stopped for more than 5 minutes
+</div>
+
+<div class="alert route-alert">
+🚨 Route deviation detected
+</div>
+
+</div>
+
+
+<!-- Journey Timeline -->
+
+<div class="card">
+
+<h2>Trip Progress</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+📍 Child Picked Up
+</div>
+
+<div class="timeline-item">
+🚌 Journey Started
+</div>
+
+<div class="timeline-item">
+🏫 School Destination
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="bottom-nav">
+
+<a href="parent-dashboard.html">🏠 Home</a>
+
+<a href="tracking.html">📍 Tracking</a>
+
+<a href="notifications.html">🔔 Alerts</a>
+
+<a href="profile.html">👤 Profile</a>
+
+</div>
+
+</body>
+</html>

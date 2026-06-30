@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency SOS - SafeRide</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f2f5f9;
+padding-bottom:80px;
+}
+
+header{
+background:linear-gradient(135deg,#d32f2f,#f44336);
+padding:20px;
+color:white;
+text-align:center;
+border-radius:0 0 20px 20px;
+}
+
+.container{
+padding:20px;
+}
+
+.card{
+background:white;
+padding:18px;
+margin-bottom:20px;
+border-radius:18px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+h2{
+color:#d32f2f;
+margin-bottom:15px;
+}
+
+.emergency-box{
+text-align:center;
+padding:20px;
+}
+
+.sos-btn{
+width:180px;
+height:180px;
+border-radius:50%;
+border:none;
+background:red;
+color:white;
+font-size:28px;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0px 5px 25px rgba(255,0,0,.4);
+margin-bottom:20px;
+transition:.3s;
+}
+
+.sos-btn:hover{
+transform:scale(1.05);
+}
+
+.panic-btn{
+width:100%;
+padding:15px;
+background:#ff9800;
+color:white;
+border:none;
+border-radius:12px;
+font-size:16px;
+cursor:pointer;
+}
+
+.location-box{
+padding:12px;
+background:#E8F5E9;
+border-radius:10px;
+margin-top:10px;
+line-height:30px;
+}
+
+.contact{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px;
+background:#f8f8f8;
+margin-bottom:10px;
+border-radius:10px;
+}
+
+.call-btn{
+background:#1565C0;
+color:white;
+padding:8px 15px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.status{
+padding:12px;
+background:#FFE5E5;
+border-left:5px solid red;
+border-radius:10px;
+line-height:30px;
+}
+
+.bottom-nav{
+position:fixed;
+bottom:0;
+width:100%;
+display:flex;
+justify-content:space-around;
+padding:15px;
+background:white;
+box-shadow:0 -2px 10px rgba(0,0,0,.1);
+}
+
+.bottom-nav a{
+text-decoration:none;
+color:#1565C0;
+font-weight:bold;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>🚨 Emergency SOS</h1>
+<p>Safety Assistance & Emergency Alerts</p>
+
+</header>
+
+<div class="container">
+
+<!-- SOS Button -->
+
+<div class="card">
+
+<h2>Emergency Action</h2>
+
+<div class="emergency-box">
+
+<button class="sos-btn">
+SOS
+</button>
+
+<button class="panic-btn">
+⚠ Panic Alert
+</button>
+
+</div>
+
+</div>
+
+
+<!-- Live Location -->
+
+<div class="card">
+
+<h2>Live Location Sharing</h2>
+
+<div class="location-box">
+
+<p>📍 Current Location:</p>
+
+<p>Rajahmundry Main Road</p>
+
+<p>🛰 Location sharing active</p>
+
+</div>
+
+</div>
+
+
+<!-- Emergency Contacts -->
+
+<div class="card">
+
+<h2>Emergency Contacts</h2>
+
+<div class="contact">
+
+<span>👨 Father</span>
+
+<button class="call-btn">
+Call
+</button>
+
+</div>
+
+<div class="contact">
+
+<span>👩 Mother</span>
+
+<button class="call-btn">
+Call
+</button>
+
+</div>
+
+<div class="contact">
+
+<span>🚔 Police</span>
+
+<button class="call-btn">
+Call
+</button>
+
+</div>
+
+<div class="contact">
+
+<span>🚑 Ambulance</span>
+
+<button class="call-btn">
+Call
+</button>
+
+</div>
+
+</div>
+
+
+<!-- Emergency Status -->
+
+<div class="card">
+
+<h2>Alert Status</h2>
+
+<div class="status">
+
+<p>🚨 Emergency alert ready</p>
+
+<p>📲 Contacts will receive notification</p>
+
+<p>📍 Live location shared instantly</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="bottom-nav">
+
+<a href="parent-dashboard.html">🏠 Home</a>
+
+<a href="tracking.html">📍 Tracking</a>
+
+<a href="notifications.html">🔔 Alerts</a>
+
+<a href="sos.html">🚨 SOS</a>
+
+</div>
+
+</body>
+</html>
